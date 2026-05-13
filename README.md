@@ -1,6 +1,6 @@
-# 🛍️ ShopNova — Full-Stack E-Commerce App
+# 🎒 Starbags — Premium Artisan E-Commerce Platform
 
-A production-ready e-commerce web application built with **React 18**, **Tailwind CSS**, and **Firebase**.
+A production-ready, luxury-focused e-commerce application built with **React 18**, **Tailwind CSS**, and **Firebase**, featuring a universal **Dark Mode** and "Artisan Luxury" aesthetic.
 
 ---
 
@@ -213,11 +213,9 @@ The promo banner shows code `WELCOME20`. To implement discounts, add coupon vali
 
 | Technology | Purpose |
 |------------|---------|
-| React 18 | UI Framework |
-| React Router v6 | Client-side routing |
-| Tailwind CSS v3 | Styling |
-| Firebase Auth | Authentication |
-| Firestore | Database |
-| Firebase Storage | Product image storage |
-| React Hot Toast | Notifications |
-| Vite | Build tool |
+| React 18 | Core Framework |
+| Vite | High-performance Build Tool |
+| Tailwind CSS | Premium Design System |
+| Firebase | Auth, DB, and Asset Storage |
+| Razorpay | Payment Gateway (Integration ready) |
+| React Hot Toast | Interaction Feedback |

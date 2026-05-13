@@ -1,6 +1,7 @@
 import React from "react";
 
 export default function ContactPage() {
+  return (
     <div className="min-h-screen bg-white dark:bg-gray-950 transition-colors duration-500">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="text-center mb-20">
@@ -77,6 +78,7 @@ export default function ContactPage() {
           </div>
         </div>
       </div>
+    </div>
     </div>
   );
 }
